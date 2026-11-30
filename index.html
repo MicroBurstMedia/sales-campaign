@@ -110,53 +110,43 @@
     }
 
     /* 3. FLUID YOUTUBE ENGINE WRAPPER */
-    .funnel-media-wrap {
-    position: relative;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    width: fit-content;
-    max-width: 100%;
-    margin: 2rem auto;
-    padding: 8px;
-    background: linear-gradient(
-        180deg,
-        rgba(20,27,42,.85),
-        rgba(8,12,20,.95)
-    );
+        .funnel-media-wrap {
+            position: relative;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: 100%;
+            max-width: 100%;
+            margin: 2rem auto;
+            padding: 8px;
+            background: linear-gradient(
+                180deg,
+                rgba(20,27,42,.85),
+                rgba(8,12,20,.95)
+            );
+            border-radius: 18px;
+            border: 1px solid rgba(255,255,255,.08);
+            box-shadow:
+                0 0 0 1px rgba(120,170,255,.10),
+                0 18px 45px rgba(0,0,0,.45),
+                0 0 40px rgba(79,140,255,.18);
+            box-sizing: border-box;
+            transition: transform .25s ease, box-shadow .25s ease;
+        }
 
-    border-radius: 18px;
-    border: 1px solid rgba(255,255,255,.08);
-    box-shadow:
-    0 0 0 1px rgba(120,170,255,.10),
-    0 18px 45px rgba(0,0,0,.45),
-    0 0 40px rgba(79,140,255,.18);
-    transition:
-        width .35s ease,
-        height .35s ease,
-        transform .25s ease,
-        box-shadow .25s ease;
+        .funnel-media-wrap:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 18px 45px rgba(0,0,0,.55), inset 0 1px 0 rgba(255,255,255,.08);
+        }
 
-}
-
-.funnel-media-wrap:hover{
-    transform:translateY(-2px);
-    box-shadow:
-        0 18px 45px rgba(0,0,0,.55),
-        inset 0 1px 0 rgba(255,255,255,.08);
-
-}
-
-.funnel-media-wrap video{
-    display:block;
-    max-width:100%;
-    max-height:80vh;
-    width:auto;
-    height:auto;
-    border-radius:12px;
-    object-fit:contain;
-
-}
+        .funnel-media-wrap iframe {
+            display: block;
+            width: 100%;
+            aspect-ratio: 9 / 16;
+            max-height: 80vh;
+            border-radius: 12px;
+            border: none;
+        }
 
     /* 4. DESIGN ELEMENT GRAPHIC CONTAINER */
     .mbm-graphic-area {
@@ -300,19 +290,12 @@
 
 <h1 style="text-align: center; margin-top: 30px; margin-bottom: 30px;" id="pop-title" class="pop-headline">Learn How We Use AI to Transform Our Social Media Into an Income-Generating Funnel System Online!<br><br>Play Video for Details.</h1>
 
-<div class="funnel-media-wrap">
-    <video controls>
-        <source src="https://www.dropbox.com/scl/fi/rap8anqmiqzvmygoi5gfs/interlink-automation-introductory-video-presentation.mp4?rlkey=6vy0lli81m4w6wr3ytlmku5z2&st=nm48ru7o&raw=1" type="video/mp4">
-    </video>
-</div>
+<!-- Embedded YouTube Video -->
+    <div class="funnel-media-wrap">
+        <iframe src="https://www.youtube.com/embed/r7id82ppolc" title="YouTube video player" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen></iframe>
+    </div>
     
-    <div class="mbm-brand-label">See How We Transform Our Social Media Into a Backend Processing Sales Pipeline System!</div>
-
-  <a href="https://interlinkdemo-k49adchy.manus.space/" target="_blank" class="mbm-btn-primary">
-    Test Demonstration
-  </a>
-
-  <div class="mbm-brand-label">If You're Looking to Get Started. Learn How We Build an Interlink Automated System at Low Cost to Assist With Our E-Commerce Business Workflow Operations.</div>
+    <div class="mbm-brand-label">If You're Interested in Learning How to Assemble a Business Workflow for Handling Specific E-Commerce Processes Online. Scroll to Learn About Our Service Product.</div>
     
     <!-- Visual Exhibits (Images) -->
     <div style="padding: 10px 0;">
@@ -423,6 +406,10 @@
 
  <br><br><a href="https://campsite.bio/microburstmedia" class="mbm-btn-secondary">
     Exit to Access Guide
+  </a>
+  
+  <a href="https://interlinkdemo-k49adchy.manus.space/" target="_blank" class="mbm-btn-primary">
+    Test Demonstration
   </a>
 
   <div class="mbm-footer-policy">
